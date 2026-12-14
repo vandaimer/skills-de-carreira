@@ -1,17 +1,17 @@
 ---
 name: "carreira-candidatura"
-description: "Prepara a pessoa para uma vaga usando só o repertório de carreira dela: aderência e lacunas, currículo personalizado e preparação para as etapas. Use quando ela trouxer uma vaga, processo seletivo ou entrevista."
+description: "Use para analisar uma vaga, adaptar o currículo, preparar ou simular uma entrevista e atualizar um processo seletivo no repertório de carreira."
 ---
 
 # Candidatura a partir do repertório de carreira
 
-Esta skill pega uma vaga e o **repertório de carreira** da pessoa (o documento único com posicionamento, experiências no formato STAR + Aprendizado e histórico de vagas) e produz o que ela precisa para aquele processo: a análise de aderência, o currículo personalizado e a preparação para cada etapa.
+Para uma vaga, reúna o material e analise os requisitos (1–2). Entregue só o que foi pedido (3–5) e termine com o registro e o fechamento (6–7). Se a pessoa só trouxe novidades de um processo, localize o registro no repertório e vá direto ao passo 6.
 
 O repertório é a única fonte permitida. A skill seleciona, ordena, resume e traduz o que está lá, mas nunca cria fatos novos.
 
 ## Regra central: tudo rastreável
 
-- Toda afirmação do currículo e toda resposta de entrevista precisa vir de uma entrada do repertório, identificada pelo ID.
+- No currículo e nas respostas de entrevista, vincule cada afirmação sobre a experiência profissional ao ID da entrada. Para trajetória, formação, idiomas e contato, cite o campo de “Dados de base”. Identifique os dados usados em cada cálculo.
 - Respeite o campo "Não posso afirmar" de cada entrada. Nenhum texto pode contradizê-lo, nem de forma sutil.
 - Números aparecem exatamente como estão no repertório. Estimativas continuam sendo apresentadas como estimativas, ou ficam de fora. Nunca estime um número, nunca crie um resultado e nunca escreva um bullet que o repertório não sustente.
 - Se a vaga pede algo que o repertório não comprova, isso é uma **lacuna**, e lacuna não vira texto bonito. Ela é mostrada para a pessoa decidir o que fazer.
@@ -27,7 +27,7 @@ O repertório é a única fonte permitida. A skill seleciona, ordena, resume e t
 3. Obtenha a vaga completa: link, texto colado ou arquivo. Se o link não abrir, peça o texto.
 4. Pergunte o que ela precisa agora, se ela ainda não disse: análise de aderência, currículo, preparação para uma etapa específica, ou tudo isso. Pergunte também a etapa atual do processo, se houver.
 
-Se o repertório não tiver dados de base (trajetória com empresas, cargos e datas, formação, idiomas, cursos, links), peça essas informações antes de montar um currículo, mostre como ficariam e grave uma seção "Dados de base" no repertório depois da aprovação. Não deduza datas nem cargos a partir das entradas.
+Se o pedido incluir currículo e faltarem dados de base (trajetória com empresas, cargos e datas, formação, idiomas, cursos, links), peça essas informações antes de montar um currículo, mostre como ficariam e grave uma seção "Dados de base" no repertório depois da aprovação. Não deduza datas nem cargos a partir das entradas.
 
 ## 2. Analisar a vaga
 
@@ -42,7 +42,7 @@ Depois compare a vaga com o **posicionamento** da pessoa. Se a vaga estiver fora
 
 ## 3. Mapa de aderência
 
-Monte uma tabela com cada requisito importante, a evidência no repertório (IDs) e o nível de cobertura:
+Monte uma tabela com cada requisito obrigatório e desejável, a evidência no repertório (IDs) e o nível de cobertura:
 
 - **Comprovado:** existe entrada que sustenta diretamente.
 - **Parcial:** existe evidência próxima, mas não exatamente o que a vaga pede.
@@ -119,18 +119,18 @@ Idioma e nível escritos com palavras, que é como eles são pesquisados: `Engli
 
 ### Checagem antes de entregar
 
-- Cada bullet começa com verbo de ação e termina em número, escala ou marca concreta?
+- Cada bullet de Work Experience começa com verbo de ação e termina com a melhor prova disponível? Registre no rastreio as exceções previstas para entradas sem número.
 - As palavras-chave da vaga aparecem onde existe evidência, na grafia da vaga?
-- O Summary tem três bullets, com as duas provas mostrando lados diferentes da carreira?
+- O Summary traz a identidade e duas provas distintas? Se, mesmo após perguntar, faltar evidência, entregue apenas os itens sustentados e indique a lacuna no rastreio.
 - O currículo cabe em duas páginas, numa coluna só?
-- Todo bullet tem ID e trecho literal no rastreio, e o trecho sustenta o bullet inteiro, inclusive o verbo e o número?
+- O rastreio cobre cada bullet inteiro, inclusive verbo e número, com ID ou “Dados de base” e os trechos literais correspondentes?
 - Ficou de fora algo verdadeiro e relevante para a vaga, como uma competência transferível marcada como Parcial? Se sim, avalie se cabe no currículo antes de entregar.
 
 ### Entrega
 
 Entregue o currículo no formato que a pessoa pedir. Se ela não pedir nenhum, entregue um documento editável.
 
-Na conversa, e não no currículo, mostre um **rastreio** em tabela: `Bullet | ID | Campo da entrada | Trecho literal que sustenta`. O trecho é copiado da entrada, sem paráfrase, para a pessoa conferir em segundos se o bullet diz o mesmo que a fonte. Se nenhum trecho sustentar o bullet inteiro, o bullet é reescrito ou cortado antes da entrega, e não apenas marcado. Abaixo da tabela, liste as lacunas encontradas. Antes do envio, peça que a pessoa revise cada bullet confirmando três pontos: a ação foi dela, os números estão na escala certa e ela conseguiria detalhar aquele ponto numa entrevista. Se o currículo estiver em outro idioma e ela quiser, traduza cada bullet para o idioma dela, para que ela saiba exatamente o que está afirmando.
+Na conversa, e não no currículo, mostre um **rastreio** em tabela: `Bullet | ID | Campo da entrada | Trecho literal que sustenta`. Copie os trechos da entrada ou dos dados de base, sem paráfrase, para a pessoa conferir em segundos se o bullet diz o mesmo que a fonte. Se os trechos em conjunto não sustentarem o bullet inteiro, o bullet é reescrito ou cortado antes da entrega, e não apenas marcado. Abaixo da tabela, liste as lacunas encontradas. Antes do envio, peça que a pessoa revise cada bullet confirmando três pontos: a ação foi dela, os números estão na escala certa e ela conseguiria detalhar aquele ponto numa entrevista. Se o currículo estiver em outro idioma e ela quiser, traduza cada bullet para o idioma dela, para que ela saiba exatamente o que está afirmando.
 
 ## 5. Preparação para as etapas
 
@@ -147,7 +147,7 @@ Se ela pedir um ensaio, conduza uma simulação: faça uma pergunta por vez, esp
 
 ## 6. Registrar a vaga
 
-Ao final, com a aprovação dela, registre a vaga em "Vagas registradas" no repertório, no modelo de registro:
+Procure a vaga em "Vagas registradas" pelo link ou pela empresa e cargo. Se houver dúvida entre processos, confirme qual é o correto. Se houver novidades (avanço de etapa, recusa ou feedback), proponha atualizar o registro existente com o status e o feedback recebido. Se nada mudou, siga para o fechamento. Para uma vaga nova, use o modelo abaixo.
 
 ```
 Data:
@@ -159,7 +159,7 @@ Lacunas identificadas:
 Status do processo:
 ```
 
-Esse histórico é o que a skill `carreira-auditoria-linkedin` usa para entender o que o mercado está pedindo. Quando ela voltar com novidades do processo (avançou, foi recusada, recebeu feedback), atualize o status e anote o feedback.
+Esse histórico é o que a skill `carreira-auditoria-linkedin` usa para entender o que o mercado está pedindo. Mostre a inclusão ou atualização, grave só com aprovação e confira o registro no repertório.
 
 Se o repertório estiver no Google Docs, edite sempre o mesmo documento com o conector de edição e confira o texto gravado depois.
 

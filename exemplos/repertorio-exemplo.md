@@ -6,7 +6,7 @@ Este documento é a fonte única da verdade sobre a minha trajetória profission
 
 Regras do repertório:
 - Cada experiência tem um ID fixo, e todo conteúdo gerado a partir daqui cita o ID de origem.
-- Números só entram com a fonte indicada. Sem fonte, o dado fica marcado como estimativa.
+- Cada número tem uma fonte. Identifico minhas estimativas como tais. Se a fonte ainda é desconhecida, o número fica a confirmar.
 - O campo "Não posso afirmar" é tão importante quanto o resultado e nunca deve ser ignorado.
 - Uma entrada só é adicionada depois da minha aprovação.
 

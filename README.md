@@ -1,5 +1,7 @@
 # Skills de Carreira para o Claude
 
+> **Base deste fork.** A versão original de Pâmela Lisboa está no commit [`47d84f1`](https://github.com/vandaimer/skills-de-carreira/tree/47d84f191df147acb79e47bf5ed304e7b612cfce), marcado como `base-fork`. Para comparar as três skills com a base, rode `git diff 47d84f1 HEAD -- "carreira-*/SKILL.md"`. Para consultar um arquivo original sem alterar sua cópia, use `git show 47d84f1:carreira-captura/SKILL.md`.
+
 Um conjunto de três skills para o Claude que ajudam você a cuidar da própria carreira a partir de uma única fonte da verdade: o seu **repertório de carreira**, um documento com as suas experiências profissionais registradas no formato que os recrutadores usam nas entrevistas.
 
 Eu criei essas skills para uso próprio, mas pensando em quem está enviando muitos currículos e cansou de reescrever a própria história do zero a cada vaga. A ideia é simples: você conta cada experiência uma vez, com calma e com detalhe, e depois reaproveita esse material para currículos, entrevistas e LinkedIn, sem que a IA invente resultados, cargos ou números que você não consegue sustentar numa conversa.

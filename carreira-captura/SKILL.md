@@ -1,6 +1,6 @@
 ---
 name: "carreira-captura"
-description: "Entrevista a pessoa sobre uma experiência profissional e registra a história no formato STAR + Aprendizado no repertório de carreira dela, sem inventar nada. Use para registrar experiências ou montar o repertório pela primeira vez."
+description: "Use para criar o repertório de carreira, revisar o posicionamento profissional ou registrar uma experiência em STAR + Aprendizado."
 ---
 
 # Captura de experiências para o repertório de carreira
@@ -28,11 +28,11 @@ Antes de qualquer coisa, descubra onde está o repertório:
 
 Se o repertório estiver no Google Docs, edite sempre o mesmo documento com o conector de edição. Nunca crie um arquivo novo para registrar uma atualização. Se o conector de edição não estiver disponível, peça para a pessoa ativá-lo antes de gravar.
 
-Leia o repertório inteiro antes de começar: posicionamento, índice, entradas existentes e a fila de próximas capturas.
+Se o repertório já existe, leia tudo, incluindo posicionamento, índice, entradas e fila de próximas capturas. Para um repertório novo, prepare o modelo com os dados disponíveis e inclua a criação do documento na aprovação do passo 2.
 
 ## 2. Primeiro uso: posicionamento
 
-Se a seção de posicionamento estiver vazia ou desatualizada há mais de três meses, comece por ela, porque é ela que dá critério para todas as outras skills. Pergunte:
+Se a pessoa pedir uma revisão ou se a seção de posicionamento estiver vazia ou desatualizada há mais de três meses, comece por ela, porque é ela que dá critério para todas as outras skills. Pergunte:
 
 - Que tipo de cargo a pessoa quer agora e o que é alvo principal versus secundário.
 - Mercado, porte de empresa, formato de trabalho e idioma.
@@ -44,7 +44,7 @@ Se as respostas forem contraditórias entre si ou com o histórico recente dela 
 
 Escreva uma frase de posicionamento em que cada parte seja comprovável. Se a frase afirma algo que o repertório ainda não sustenta, diga isso e reescreva.
 
-Mostre a seção completa e só grave depois da aprovação.
+Mostre a seção completa com a data de atualização. Após a aprovação, grave e confira o texto no documento. Se o pedido era só criar o repertório ou definir o posicionamento, encerre aqui e sugira a próxima história a capturar.
 
 ## 3. Escolher a história
 
@@ -56,7 +56,7 @@ Se a pessoa já chegou com uma história, siga com ela. Se não, sugira uma da f
 
 ## 4. Ouvir e entrevistar
 
-Peça que a pessoa conte a história do jeito dela, sem se preocupar com formato. Áudio e transcrições são bem-vindos.
+Se ainda não recebeu o relato, peça que a pessoa conte a história do jeito dela, sem se preocupar com formato. Áudio e transcrições são bem-vindos.
 
 Depois, entreviste em rodadas de **no máximo quatro perguntas**, numeradas, até cobrir todos os campos do modelo de entrada. Foque no que mais faz falta:
 
@@ -67,7 +67,7 @@ Depois, entreviste em rodadas de **no máximo quatro perguntas**, numeradas, at�
 - **Aprendizado:** o que ela faria diferente hoje.
 - **Limites:** o que ela não fez, não domina ou não pode afirmar.
 
-Quando ela der uma estimativa, aceite e registre como estimativa. Quando não houver número, registre o resultado como qualitativo e diga de quem é o relato.
+Avance quando cada campo factual tiver uma resposta ou estiver marcado como `a confirmar` após a pergunta. Se faltar a fonte de um número, pergunte de onde veio e mantenha o valor pendente fora do resultado até a confirmação. Quando ela der uma estimativa, aceite e registre como estimativa. Quando não houver número, registre o resultado como qualitativo e diga de quem é o relato.
 
 Comentários curtos entre as rodadas são bem-vindos quando ajudam: um ponto forte que ela não percebeu, um risco de como a história vai soar numa entrevista, uma pergunta que um recrutador certamente faria.
 
@@ -100,8 +100,7 @@ Com a aprovação:
 1. Adicione a entrada em "Experiências registradas", com o título da entrada como subtítulo.
 2. Adicione a linha no índice: `ID · Título · Tipo · Empresa e período`.
 3. Na "Fila de próximas capturas", remova a história capturada e acrescente as novas histórias que apareceram na conversa, com uma linha de contexto cada.
-4. Se o posicionamento foi alterado, atualize a data da última atualização.
-5. Leia o documento de novo e confira se o texto gravado está igual ao aprovado.
+4. Releia o documento. Confira o texto aprovado, uma única entrada e uma única linha de índice com o mesmo ID, e a fila atualizada. Se algo falhou, informe o que ficou pendente e complete apenas o que falta.
 
 ## 8. Fechar
 
@@ -140,7 +139,7 @@ Este documento é a fonte única da verdade sobre a minha trajetória profission
 
 Regras do repertório:
 - Cada experiência tem um ID fixo, e todo conteúdo gerado a partir daqui cita o ID de origem.
-- Números só entram com a fonte indicada. Sem fonte, o dado fica marcado como estimativa.
+- Cada número tem uma fonte. Identifico minhas estimativas como tais. Se a fonte ainda é desconhecida, o número fica a confirmar.
 - O campo "Não posso afirmar" é tão importante quanto o resultado e nunca deve ser ignorado.
 - Uma entrada só é adicionada depois da minha aprovação.
 
@@ -154,6 +153,8 @@ Plano B:
 Frase de posicionamento:
 
 ## 2. Banco de experiências
+### Dados de base
+[Empresas, cargos e datas, formação, idiomas, cursos e links confirmados pela pessoa]
 ### Índice
 Formato: ID · Título · Tipo · Empresa e período
 ### Modelo de entrada

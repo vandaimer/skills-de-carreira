@@ -1,6 +1,6 @@
 ---
 name: "carreira-auditoria-linkedin"
-description: "Audita o perfil de LinkedIn da pessoa contra o repertório de carreira e as vagas que ela vem analisando, e entrega um relatório de ajustes com evidência. Use só quando ela pedir uma revisão ou auditoria do LinkedIn."
+description: "Use só quando a pessoa pedir uma auditoria ou revisão do LinkedIn ou quiser conferir os ajustes de uma auditoria anterior com base no repertório e nas vagas."
 ---
 
 # Auditoria do LinkedIn a partir do repertório de carreira
@@ -45,17 +45,23 @@ Siga esta ordem de precedência:
 
 Todas as sugestões de texto saem no idioma definido, e as palavras-chave sempre na grafia em que aparecem nas vagas.
 
-### Amostra de vagas
-
-A fonte principal são as vagas registradas no repertório. A pessoa também pode colar um lote de vagas só para esta auditoria, sem registrá-las; quanto mais vagas, menos o ranking depende das particularidades de uma empresa e mais ele reflete o mercado. Informe no relatório quantas vagas foram usadas e de onde vieram. Com menos de dez vagas, avise que o ranking é indicativo; com menos de três, avise que a comparação com o mercado fica fraca e que a auditoria vai se apoiar principalmente no posicionamento. Nesse caso, não monte tabela de ranking com porcentagem: liste os termos do posicionamento e das palavras-chave das entradas, indicando a origem de cada um, e sugira registrar vagas para a próxima auditoria.
-
 ## 2. Ler o mercado a partir das vagas
 
-Dê mais peso às vagas dos últimos três meses e às que estão alinhadas ao posicionamento atual. Monte o ranking assim:
+### Amostra de vagas
+
+A fonte principal são as vagas registradas no repertório. A pessoa também pode colar um lote de vagas só para esta auditoria, sem registrá-las; quanto mais vagas, menos o ranking depende das particularidades de uma empresa e mais ele reflete o mercado. Informe no relatório quantas vagas foram usadas e de onde vieram. Conte cada vaga uma vez, mesmo que apareça no histórico e no lote enviado.
+
+- **0 a 2 vagas** — Avise que a comparação com o mercado é fraca. Liste os termos do posicionamento e das entradas com a origem de cada um, sem porcentagens. Sugira registrar mais vagas. Siga para o passo 3 usando essa lista no lugar do ranking e priorize o alvo principal. Trate a frequência no mercado como desconhecida.
+- **3 a 9 vagas** — Calcule o ranking abaixo e sinalize que é indicativo.
+- **10 ou mais vagas** — Calcule o ranking abaixo.
+
+### Ranking para três ou mais vagas
+
+Na escolha dos ajustes, dê mais peso às vagas dos últimos três meses e às alinhadas ao posicionamento atual. Preserve a frequência observada no ranking.
 
 1. Liste os termos que podem servir de filtro numa busca: ferramentas, sistemas, metodologias, certificações, setores e competências técnicas da área (por exemplo, "organizational design" em People, "financial modeling" em Finanças, "Kubernetes" em Engenharia).
 2. Junte as variações do mesmo termo (sinônimos, siglas e grafias diferentes) e use a forma que mais aparece nas vagas.
-3. Conte em quantas vagas cada termo aparece e ordene do mais para o menos frequente, com a porcentagem. Faça as contagens e as porcentagens com código.
+3. Calcule com código a porcentagem de cada termo (`100 × vagas com o termo / total de vagas`). Conte o termo uma vez por vaga, mesmo com várias grafias. Ordene por frequência decrescente.
 4. Corte do ranking o que não diferencia ninguém numa busca e liste esses termos à parte, como **Cortados**: competências comportamentais genéricas ("communication", "teamwork") e o básico que qualquer profissional da área domina. Quando não estiver claro se um termo é comportamental ou técnico, mantenha no ranking e explique a dúvida.
 5. Destaque os **termos específicos**: pouco frequentes na amostra, mas que sinalizam uma exigência forte da vaga quando aparecem. Se a pessoa tiver evidência de algum deles, ele pode virar um diferencial no título.
 
@@ -111,10 +117,10 @@ Confira de forma enxuta. Os limites e opções do LinkedIn citados abaixo mudam 
 
 ## 4. Relatório
 
-Entregue o relatório na conversa, nesta ordem:
+Na reauditoria, entregue na conversa apenas o que mudou, o que ficou pendente e as novidades, com as mesmas exigências de evidência para cada sugestão. Na primeira auditoria, entregue o relatório na conversa nesta ordem.
 
 1. **Diagnóstico em três frases:** o quanto o perfil está alinhado ao posicionamento e aparece nas buscas pelos termos das vagas, e o principal ajuste.
-2. **Ranking de palavras-chave:** tabela `Rank | Termo | % das vagas | Evidência (ID) | Está no perfil?`, com as listas de Cortados e de termos específicos abaixo e o tamanho e a origem da amostra.
+2. **Palavras-chave:** informe tamanho e origem da amostra. Com até duas vagas, entregue a lista com origens do passo 2. A partir de três vagas, entregue a tabela `Rank | Termo | % das vagas | Evidência (ID) | Está no perfil?`, com as listas de Cortados e de termos específicos abaixo.
 3. **Ajustes prioritários:** no máximo cinco, do maior para o menor impacto, cada um com o que mudar, por que e o ID que sustenta.
 4. **Sugestões de texto:** três opções de título com uma recomendada, e uma proposta para o Sobre, construídas só com o repertório e no idioma definido. Abaixo de cada sugestão, mostre o ID e o trecho literal da entrada que sustenta cada afirmação, sem paráfrase; se nenhum trecho sustentar uma afirmação, ela sai da sugestão. Para as experiências, sugira a apresentação da empresa e as competências associadas quando o repertório sustentar.
 5. **Contradições e perguntas:** as contradições com o repertório, a corrigir, e uma tabela das afirmações não registradas com a pergunta para cada uma e o peso dela para o alvo.
